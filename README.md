@@ -75,24 +75,3 @@ Customer churn prediction is widely used in industries like telecom, banking, an
 
 ---
 
-## 📈 Resume Value
-You can highlight this project as:
-- *“Built a Customer Churn Prediction Model using Machine Learning”*  
-- *“Performed EDA and derived actionable business insights”*  
-
-This project is a strong discussion point during interviews.
-
----
-
-## 🖼️ Suggested Visuals for Presentation
-When recording your LinkedIn video, include:
-- Churn rate bar/pie chart  
-- Count plots for contract type, internet service, etc.  
-- Tenure vs churn distribution  
-- Correlation heatmap  
-- Confusion matrix heatmap  
-
----
-
-## 🙌 Credits
-Developed as part of **Team Scrock IT Solutions – Week 3 Data Science Task Project**.
